@@ -25,7 +25,7 @@ Add spider data:
 
 * Connect to shop
 * Add initial request URL: for example, for switching to list or grid view
-* Add XPaths for next page, selector
+* Add XPaths for next page & selector
 * Add field data: input, output processors, type, Xpath
 * Check parse detailed info if needed; if enabled, spider will follow item URL and parse fields with 'detail' type; note that this slows down parsing of data
 
