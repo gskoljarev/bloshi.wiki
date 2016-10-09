@@ -7,7 +7,7 @@
 
 **scraper** uses so-called _spiders_ to parse data.
 
-**bloshi** stores spider data and data parsed by them
+**bloshi** stores spider data and data parsed by them.
 
 
 ## General workflow
