@@ -10,7 +10,7 @@
 **bloshi** stores spider data and data parsed by them
 
 
-## General workflow ##
+## General workflow
 
 Add shop data:
 
@@ -28,3 +28,33 @@ Add spider data:
 * Add XPaths for next page, selector
 * Add field data: input, output processors, type, Xpath
 * Check parse detailed info if needed; if enabled, spider will follow item URL and parse fields with 'detail' type; note that this slows down parsing of data
+
+### Parse data
+
+```
+workon bloshiproject
+cd scraper
+```
+
+Parse data for shop with code VMN
+```
+scrapy crawl spider -a shop=VMN
+```
+
+Parse data for shop with code AHL and category with code PC
+```
+scrapy crawl spider -a shop=AHL -a category=PC
+```
+
+### View data
+
+```
+workon bloshiproject
+cd bloshi
+```
+
+```
+python manage.py runserver 0.0.0.0:8888
+```
+
+View interface at: ```http://localhost:8888/admin/```
