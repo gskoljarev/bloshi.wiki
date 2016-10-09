@@ -2,7 +2,7 @@
 
 * Linux distribution
 
-Recommended: **Ubuntu 14.04** or **16.04** ([http://www.ubuntu.com](http://www.ubuntu.com))
+Recommended: **Ubuntu 14.04** or **16.04** ([https://www.ubuntu.com/download](https://www.ubuntu.com/download))
 
 ### Setup
 
