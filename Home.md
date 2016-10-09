@@ -5,4 +5,8 @@
 **bloshi** parses product data from webshops and presents it via an interface for analysis.
 This enables easy viewing, comparison and tracking of products.
 
-Shoutout to [/r/flipping](http://www.reddit.com/r/flipping)!
+Technologies used:
+
+* Linux distribution
+* Django 1.10
+* Scrapy 1.12
