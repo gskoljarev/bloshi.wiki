@@ -36,14 +36,19 @@ workon bloshiproject
 cd scraper
 ```
 
-Parse data for shop with code VMN
+Parse & save data for shop with code VMN
 ```
-scrapy crawl spider -a shop=VMN
+scrapy crawl spider -a shop=VMN -a save=1
 ```
 
-Parse data for shop with code AHL and category with code PC
+Parse & save data for shop with code AHL and category with code PC
 ```
-scrapy crawl spider -a shop=AHL -a category=PC
+scrapy crawl spider -a shop=AHL -a category=PC -a save=1
+```
+
+Parse data for shop with code AHL (for testing only, parsing without saving)
+```
+scrapy crawl spider -a shop=AHL -a category=PC -a save=0 -a save_temp=0
 ```
 
 ### View data
