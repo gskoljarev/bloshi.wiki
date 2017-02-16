@@ -38,17 +38,17 @@ cd scraper
 
 Parse & save data for shop with code VMN
 ```
-scrapy crawl spider -a shop=VMN -a save=1
+scrapy crawl spider -a save=1 -a shop=VMN 
 ```
 
 Parse & save data for shop with code AHL and category with code PC
 ```
-scrapy crawl spider -a shop=AHL -a category=PC -a save=1
+scrapy crawl spider -a category=PC -a save=1 -a shop=AHL 
 ```
 
 Parse data for shop with code AHL (for testing only, parsing without saving)
 ```
-scrapy crawl spider -a shop=AHL -a category=PC -a save=0 -a save_temp=0
+scrapy crawl spider -a category=PC -a save=0 -a save_temp=0 -a shop=AHL
 ```
 
 ### View data
